@@ -1,0 +1,10 @@
+export enum MonsterState {
+  IDLE = 'IDLE',
+  PATROL = 'PATROL',
+  INVESTIGATE = 'INVESTIGATE',
+  DETECT = 'DETECT',
+  CHASE = 'CHASE',
+  SEARCH = 'SEARCH',
+  RETURN = 'RETURN',
+  ATTACK = 'ATTACK',
+}

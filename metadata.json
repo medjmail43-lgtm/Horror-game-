@@ -1,0 +1,6 @@
+{
+  "name": "THE LAST SHIFT",
+  "description": "3D first-person psychological survival horror game set inside underground research facility Facility 09, optimized for Android touch devices and offline play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

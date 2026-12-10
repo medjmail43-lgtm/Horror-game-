@@ -1,0 +1,43 @@
+.industrial-panel {
+  background-color: var(--surface-panel);
+  border: 1px solid var(--border-steel);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.65);
+}
+
+.industrial-btn {
+  min-height: 44px;
+  border: 1px solid rgba(158, 168, 159, 0.24);
+  background-color: rgba(18, 25, 21, 0.9);
+  color: var(--text-primary);
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.industrial-btn:hover {
+  border-color: rgba(212, 146, 58, 0.6);
+  background-color: rgba(26, 36, 30, 0.96);
+}
+
+.industrial-btn:active {
+  transform: scale(0.98);
+}
+
+.industrial-btn-primary {
+  min-height: 46px;
+  border: 1px solid rgba(212, 146, 58, 0.7);
+  background-color: rgba(156, 98, 28, 0.28);
+  color: #f3e4cd;
+}
+
+.industrial-btn-primary:hover {
+  background-color: rgba(186, 118, 34, 0.42);
+}
+
+.scanline-bg {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
